@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: fathom
+    runtime: node
+    repo: https://github.com/domgrimm/fathom
+    plan: free
+    region: oregon
+    buildCommand: npm install
+    startCommand: npm start
