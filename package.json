@@ -1,0 +1,15 @@
+{
+  "name": "fathom",
+  "version": "1.0.0",
+  "description": "a shared sea. the water is a function of the people.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8"
+  }
+}

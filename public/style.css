@@ -1,0 +1,97 @@
+:root {
+  --ink: #6b7f96;
+  --faint: rgba(107, 127, 150, 0.45);
+  --glow: #b8dcff;
+  --text: #8ba0b8;
+  --bg: #03050c;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; height: 100%; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 14px/1.7 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+a {
+  color: var(--glow);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(184, 220, 255, 0.35);
+}
+a:hover { color: #fff; border-bottom-color: #fff; }
+
+#sea { position: fixed; inset: 0; display: block; }
+
+.hud {
+  position: fixed;
+  z-index: 2;
+  pointer-events: none;
+  user-select: none;
+}
+.hud a { pointer-events: auto; }
+
+#title { top: 18px; left: 20px; }
+#title .word {
+  font-size: 15px;
+  letter-spacing: 0.42em;
+  color: var(--glow);
+  text-transform: uppercase;
+}
+#title .sub {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  margin-top: 6px;
+  color: var(--faint);
+}
+
+#tally { bottom: 18px; left: 20px; font-size: 11px; letter-spacing: 0.18em; }
+#status {
+  bottom: 18px;
+  left: 20px;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: #9a6b6b;
+  display: none;
+}
+
+#link-deep {
+  bottom: 18px;
+  right: 20px;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+}
+
+.deep-body { overflow: auto; }
+.sheet { max-width: 620px; margin: 0 auto; padding: 72px 24px 96px; }
+
+.ledger h1 {
+  color: var(--glow);
+  letter-spacing: 0.4em;
+  font-size: 14px;
+  font-weight: normal;
+  text-transform: uppercase;
+  margin: 0 0 4px;
+}
+.ledger .ledger-sub { color: var(--faint); font-size: 11px; letter-spacing: 0.14em; margin: 0 0 48px; }
+
+.ledger h2 {
+  color: var(--glow);
+  letter-spacing: 0.24em;
+  font-size: 11px;
+  font-weight: normal;
+  text-transform: uppercase;
+  margin: 44px 0 10px;
+  border-top: 1px solid rgba(107, 127, 150, 0.18);
+  padding-top: 16px;
+}
+.ledger p { color: var(--text); margin: 10px 0; }
+.ledger .dim { color: var(--faint); }
+.ledger .eq { color: var(--glow); letter-spacing: 0.1em; }
+.ledger .struck { color: var(--faint); text-decoration: line-through; }
+.ledger ul { list-style: none; padding: 0; margin: 8px 0; }
+.ledger li { color: var(--text); padding: 2px 0; }
+
+.sig { margin-top: 72px; color: var(--faint); font-size: 12px; letter-spacing: 0.1em; }
